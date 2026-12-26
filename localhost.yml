@@ -39,6 +39,7 @@
         - logi-options+
         - mas
         - metals
+        - mole
         - obsidian
         - pipx
         - rustup
